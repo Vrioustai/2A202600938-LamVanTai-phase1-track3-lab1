@@ -42,5 +42,24 @@
 - Đi kèm với sự gia tăng độ chính xác này là sự đánh đổi về chi phí tính toán và thời gian: mỗi câu hỏi xử lý qua cơ chế Reflexion tốn thêm trung bình khoảng 187 tokens và mất thêm ~4.4 giây chờ đợi.
 - Tổng kết lại, việc áp dụng Self-Reflection trong các AI Agents mang lại khả năng tự bắt lỗi cực tốt. Thiết kế này đặc biệt phù hợp cho các bài toán yêu cầu độ tin cậy và chính xác tuyệt đối mà không quá khắt khe về thời gian hay chi phí gọi API.
 
+## 6. Kết quả chạy Golden Test Set (Bonus)
+Sau khi hoàn thiện mô hình, Agent đã được chạy đánh giá trên bộ **Golden Test Set** (20 câu hỏi).
+Kết quả cho thấy cơ chế Reflexion tiếp tục phát huy hiệu quả tuyệt đối:
+
+- **ReAct Agent (0 reflections):**
+  - Số lượng câu hỏi hoàn thành: 20/20
+  - Tỷ lệ chính xác (Accuracy): 95.00 %
+  - Trung bình token/câu: 779.65 tokens
+  - Thời gian phản hồi trung bình: 7.39 giây
+
+- **Reflexion Agent:**
+  - Số lượng câu hỏi hoàn thành: 20/20
+  - Tỷ lệ chính xác (Accuracy): 100.00 %
+  - Cải thiện độ chính xác: +5.00 %
+  - Trung bình token/câu: 881.10 tokens
+  - Thời gian phản hồi trung bình: 9.54 giây
+
+**Nhận xét:** Agent xuất sắc vượt qua toàn bộ các câu hỏi ẩn với độ chính xác đạt mốc **100%**. Chi phí token tăng khoảng ~101 tokens/câu và thời gian chạy tăng thêm khoảng ~2 giây/câu để thực hiện quá trình phản tư, hoàn toàn xứng đáng với mức độ hoàn hảo của kết quả đầu ra.
+
 ---
-*Báo cáo được tự động tạo vào ngày 18/06/2026*
+*Báo cáo được cập nhật vào ngày 18/06/2026*
